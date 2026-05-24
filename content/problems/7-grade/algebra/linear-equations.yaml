@@ -1,0 +1,120 @@
+meta:
+  id: "7-algebra-eq-01"
+  grade: 7
+  semester: "上"
+  chapter: "第三章 一元一次方程"
+  topic: "方程的概念与解法"
+  tags: ["代数", "方程", "基础"]
+
+concepts:
+  - id: "concept_eq_01"
+    name: "方程的定义"
+    description: "含有未知数的等式叫做方程"
+    
+  - id: "concept_eq_02"
+    name: "方程的解"
+    description: "使方程左右两边相等的未知数的值"
+
+problems:
+  - id: "prob_eq_01_01"
+    type: "multiple_choice"
+    concept: "concept_eq_02"
+    difficulty: 1
+    
+    question: |
+      下列哪个是方程 $2x + 3 = 7$ 的解？
+    
+    options:
+      - text: "$x = 1$"
+        correct: false
+      - text: "$x = 2$"
+        correct: true
+      - text: "$x = 3$"
+        correct: false
+      - text: "$x = 4$"
+        correct: false
+    
+    feedback:
+      correct: |
+        ✅ 正确！
+        
+        验证：将 $x = 2$ 代入方程
+        $$2(2) + 3 = 4 + 3 = 7$$ ✓
+      
+      incorrect: |
+        ❌ 不正确。试着将每个选项代入方程，看看哪个使等式成立？
+    
+    hint: "将每个选项代入方程，检验等式是否成立"
+    
+    explanation: |
+      ## 解题步骤
+      
+      **方法一：代入验证法**
+      
+      依次将选项代入方程：
+      
+      - $x = 1$: $2(1) + 3 = 5 \neq 7$ ❌
+      - $x = 2$: $2(2) + 3 = 7$ ✓ ✅
+      - $x = 3$: $2(3) + 3 = 9 \neq 7$ ❌
+      - $x = 4$: $2(4) + 3 = 11 \neq 7$ ❌
+      
+      **方法二：直接解法**
+      
+      $$
+      \begin{align*}
+      2x + 3 &= 7 \\
+      2x &= 7 - 3 \\
+      2x &= 4 \\
+      x &= 2
+      \end{align*}
+      $$
+      
+      **拓展思考**：为什么两种方法得到的结果相同？
+    
+    learning_objective: "掌握方程解的概念，学会代入验证法"
+    common_mistakes:
+      - "忘记检验所有选项"
+      - "计算错误导致选错"
+
+  - id: "prob_eq_01_02"
+    type: "multiple_choice"
+    concept: "concept_eq_01"
+    difficulty: 1
+    
+    question: |
+      下列哪个不是方程？
+    
+    options:
+      - text: "$3x + 2 = 8$"
+        correct: false
+      - text: "$5 - 2 = 3$"
+        correct: true
+      - text: "$x^2 - 4 = 0$"
+        correct: false
+      - text: "$\\frac{x}{2} = 5$"
+        correct: false
+    
+    feedback:
+      correct: |
+        ✅ 正确！
+        
+        $5 - 2 = 3$ 是一个等式，但不含有未知数，所以不是方程。
+      
+      incorrect: |
+        ❌ 不正确。方程必须含有未知数。
+    
+    hint: "方程的定义：含有未知数的等式"
+    
+    explanation: |
+      ## 方程的定义
+      
+      方程是**含有未知数的等式**。
+      
+      分析各选项：
+      
+      - $3x + 2 = 8$：含有未知数 $x$，是方程 ✓
+      - $5 - 2 = 3$：不含未知数，不是方程 ✗
+      - $x^2 - 4 = 0$：含有未知数 $x$，是方程 ✓
+      - $\frac{x}{2} = 5$：含有未知数 $x$，是方程 ✓
+    
+    learning_objective: "理解方程的定义，能识别方程"
