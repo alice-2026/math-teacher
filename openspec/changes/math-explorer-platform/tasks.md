@@ -16,23 +16,23 @@
 - [x] 1.2.1 配置 Dexie.js（IndexedDB 封装）
 - [x] 1.2.2 创建数据库 schema 和类型定义
 - [x] 1.2.3 实现数据导出/导入功能
-- [ ] 1.2.4 配置 PWA（vite-plugin-pwa）
-- [ ] 1.2.5 创建 manifest.json 和应用图标
-- [ ] 1.2.6 配置 GitHub Actions CI/CD
-- [ ] 1.2.7 创建 GitHub Pages 部署流程
+- [x] 1.2.4 配置 PWA（vite-plugin-pwa）
+- [x] 1.2.5 创建 manifest.json 和应用图标
+- [x] 1.2.6 配置 GitHub Actions CI/CD
+- [x] 1.2.7 创建 GitHub Pages 部署流程
 
 ## Phase 2: 内容管理系统
 
 ### 2.1 YAML 题库系统
-- [ ] 2.1.1 定义题库 YAML schema
-- [ ] 2.1.2 创建 YAML 验证工具（Zod）
+- [x] 2.1.1 定义题库 YAML schema
+- [x] 2.1.2 创建 YAML 验证工具（Zod）
 - [ ] 2.1.3 实现 YAML → JSON 编译脚本
 - [ ] 2.1.4 实现 TypeScript 类型自动生成
 - [ ] 2.1.5 创建题库加载器（按需加载）
 - [ ] 2.1.6 编写题库单元测试
 
 ### 2.2 SVG 图形生成系统
-- [ ] 2.2.1 创建数轴生成器（NumberLineGenerator）
+- [x] 2.2.1 创建数轴生成器（NumberLineGenerator）
 - [ ] 2.2.2 创建坐标系生成器（CoordinateSystemGenerator）
 - [ ] 2.2.3 创建几何图形生成器（GeometryShapesGenerator）
 - [ ] 2.2.4 创建函数图像生成器（FunctionGraphGenerator）
